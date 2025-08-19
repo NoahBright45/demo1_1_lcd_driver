@@ -1,0 +1,22 @@
+{
+    "cmake.cmakePath": "cube-cmake",
+    "cmake.configureArgs": [
+        "-DCMAKE_COMMAND=cube-cmake"
+    ],
+    "cmake.preferredGenerators": [
+        "Ninja"
+    ],
+    "stm32cube-ide-clangd.path": "cube",
+    "stm32cube-ide-clangd.arguments": [
+        "starm-clangd",
+        "--query-driver=${env:CUBE_BUNDLE_PATH}/st-arm-clang/19.1.6+st.8/bin/starm-clang.exe"
+    ],
+    "clangd.arguments": [
+    "--query-driver=${env:CUBE_BUNDLE_PATH}/st-arm-clang/19.1.6+st.8/bin/starm-clang.exe,${env:CUBE_BUNDLE_PATH}/st-arm-clang/19.1.6+st.8/bin/starm-clang++.exe"
+    ],
+    "files.associations": {
+        "key.h": "c",
+        "led.h": "c"
+    },
+    "C_Cpp.default.compilerPath": "C:/Users/27294/AppData/Local/stm32cube/bundles/st-arm-clang/19.1.6+st.8/bin/starm-clang.exe",
+}
